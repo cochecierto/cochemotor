@@ -5,7 +5,7 @@
 **Canales:** Facebook @cochemotor.es (https://www.facebook.com/cochemotor.es/). Instagram solo si la cuenta CocheMotor está creada y vinculada en el momento de aprobar; según el registro disponible a 8 de diciembre de 2026 seguía pendiente de creación/vinculación, por lo que no se da por disponible.
 **Identidad:** logo oficial coche+check, «Compra claro. Vende mejor.», azul #012355, rojo #CF1E21.
 **Horario propuesto (Europe/Madrid):** laborables 19:30; fines de semana 11:30; 1 y 6 de enero 12:00. Es la misma hipótesis inicial del plan de diciembre, pendiente de ajustar con datos reales de la página.
-**Métricas del mes anterior:** no hay métricas verificadas que aplicar. La página de Facebook se creó el 8 de diciembre de 2026 y el plan de diciembre quedó pendiente de aprobación, así que no existe una base publicada de noviembre ni resultados verificados de diciembre en el momento de generar este plan. No se inventan resultados; el horario y los formatos se revisarán cuando haya datos reales.
+**Métricas del mes anterior:** no hay métricas verificadas que aplicar. La página de Facebook se creó el 8 de diciembre de 2026, así que no existe una base publicada de noviembre; el plan de diciembre fue aprobado después para su programación en Facebook, pero aún no hay resultados verificados de diciembre en el momento de generar este plan. No se inventan resultados; el horario y los formatos se revisarán cuando haya datos reales.
 **Aprobación:** ninguna pieza se genera en imagen, se programa ni se publica hasta que Juan apruebe expresamente el plan o la pieza exacta. Todas las publicaciones están en estado «pendiente de aprobación».
 
 ## Criterio humano en época de IA
