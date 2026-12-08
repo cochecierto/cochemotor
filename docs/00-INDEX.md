@@ -85,3 +85,9 @@
 - [Spec 012 — Skills internas de SEO, copy y privacidad web](../specs/012-growth-compliance-skills/spec.md)
 - [Spec 013 — Agente de experiencia móvil CocheMotor](../specs/013-mobile-app-ux/spec.md)
 - [Spec 014 — Corrección integral de flujos web y publicación](../specs/014-web-flows-production-readiness/spec.md)
+
+## Marketing RRSS
+
+- [Plan RRSS diciembre 2026](marketing/plan-rrss-diciembre-2026.md)
+- [Calendario RRSS diciembre 2026](marketing/calendario-rrss-diciembre-2026.csv)
+- [Subagente de marketing RRSS](../.agents/skills/cochemotor-marketing-rrss/SKILL.md)
