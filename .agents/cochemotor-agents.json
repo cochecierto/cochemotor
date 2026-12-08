@@ -2,7 +2,7 @@
   "$schema": "https://json-schema.org/draft/2020-12/schema",
   "organization": "CocheMotor Virtual AI Staff",
   "version": "1.0.0",
-  "updated_at": "2026-09-12",
+  "updated_at": "2026-12-08",
   "framework": "Spec-Driven Development (SDD)",
   "agents": [
     {
@@ -155,10 +155,11 @@
     {
       "id": "cochemotor-growth",
       "title": "Marketing, SEO y Marca",
-      "scope": "SEO local, SEO programático de modelos VO, gobernanza de marca y copy de conversión",
+      "scope": "SEO local, SEO programático de modelos VO, gobernanza de marca, copy de conversión y marketing informativo en redes sociales",
       "skills": [
         ".agents/skills/cochemotor-seo/SKILL.md",
-        ".agents/skills/cochemotor-copy-automocion/SKILL.md"
+        ".agents/skills/cochemotor-copy-automocion/SKILL.md",
+        ".agents/skills/cochemotor-marketing-rrss/SKILL.md"
       ],
       "subagents": [
         "seo-local-agent",
@@ -168,8 +169,21 @@
         "cochemotor-mobile-app-ux",
         "brand-governance-agent",
         "conversion-copy-agent",
-        "cochemotor-copy-automocion"
+        "cochemotor-copy-automocion",
+        "cochemotor-marketing-rrss"
       ]
+    },
+    {
+      "id": "cochemotor-marketing-rrss",
+      "title": "Marketing RRSS informativo",
+      "scope": "Contenido diario informativo para compradores de coche de ocasión en Facebook e Instagram: pasos, preguntas y comprobaciones antes de comprar, con criterio humano y conversión a cochemotor.es",
+      "skills": [
+        ".agents/skills/cochemotor-marketing-rrss/SKILL.md",
+        ".agents/skills/cochemotor-brand-identity/SKILL.md",
+        ".agents/skills/cochemotor-copy-automocion/SKILL.md"
+      ],
+      "requires_human_approval": true,
+      "parent_agent": "cochemotor-growth"
     },
     {
       "id": "cochemotor-finance",

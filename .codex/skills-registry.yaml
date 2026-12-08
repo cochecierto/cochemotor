@@ -92,8 +92,8 @@ owned_skills:
     priority: 13
     purpose: UX de flujos móviles B2B/B2C, accesibilidad táctil, patrones de plataforma y pruebas en dispositivos sin cambiar arquitectura o producto sin aprobación.
 
-external_skills:
-  admission_policy: .agents/skills/cochemotor-director/references/external-skill-admission.md
-  registry: .codex/vendor-lock.yaml
-  installation_allowed: false
-
+  - name: cochemotor-marketing-rrss
+    status: in-development
+    version: 0.1.0
+    priority: 14
+    purpose: Marketing RRSS informativo para compradores de coche de ocasión, con criterio humano y aprobación previa de Juan.
