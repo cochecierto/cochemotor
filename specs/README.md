@@ -1,7 +1,7 @@
 # Especificaciones de iniciativas
 
 Esta carpeta contiene las especificaciones funcionales y técnicas de
-iniciativas concretas de Inmobia360 LATAM siguiendo la metodología SDD.
+iniciativas concretas de CocheMotor siguiendo la metodología SDD.
 
 ## Estructura
 
