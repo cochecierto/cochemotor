@@ -74,4 +74,6 @@
 
 - [Plan RRSS diciembre 2026](marketing/plan-rrss-diciembre-2026.md)
 - [Calendario RRSS diciembre 2026](marketing/calendario-rrss-diciembre-2026.csv)
+- [Plan RRSS enero 2027](marketing/plan-rrss-2027-01.md)
+- [Calendario RRSS enero 2027](marketing/calendario-rrss-2027-01.csv)
 - [Subagente de marketing RRSS](../.agents/skills/cochemotor-marketing-rrss/SKILL.md)
